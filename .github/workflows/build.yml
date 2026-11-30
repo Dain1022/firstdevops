@@ -63,6 +63,6 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           context: ./guestbook
-          push: ${{ github.event_name != 'pull_request' && github.ref == 'refs.heads/main' }}
+          push: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
           tags: ${{ steps.meta.outputs.tags }}
           platforms: linux/amd64,linux/arm64
