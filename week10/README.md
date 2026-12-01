@@ -5,8 +5,14 @@
 ### 1. replicas를 5로 늘리기
 <img width="488" height="96" alt="스크린샷 2026-11-18 103231" src="https://github.com/user-attachments/assets/4904f32c-e8e5-4ed2-be30-1b94e0bb3918" />
 
+
+
+
 ### 2. 서로 다른 pod hostname 
 <img width="347" height="56" alt="스크린샷 2026-11-18 103757" src="https://github.com/user-attachments/assets/219ee898-9b76-469f-ba78-894d325a12d3" />
+
+
+
 새로고침
 <img width="373" height="59" alt="스크린샷 2026-11-18 103802" src="https://github.com/user-attachments/assets/6e80791a-a7dc-428a-968b-be5eb47d2085" />
 
